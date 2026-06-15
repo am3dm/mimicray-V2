@@ -1,0 +1,10 @@
+node_modules/
+.env
+/tmp/
+*.log
+/dist/
+*.db
+reports/
+forensics/
+dashboard/node_modules/
+dashboard/build/
