@@ -86,4 +86,4 @@ By using this Software, you agree to indemnify and hold harmless the authors, co
 
 *This disclaimer is subject to change. Always refer to the latest version in the project repository.*
 
-*Last updated: June 2025*
+*Last updated: June 2026*
